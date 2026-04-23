@@ -1,0 +1,1778 @@
+[
+  {
+    "qid": "hp1",
+    "difficulty": "easy",
+    "question": "Which university did the author of The Hobbit teach at?",
+    "gold_answer": "Oxford University",
+    "context": [
+      {
+        "title": "J. R. R. Tolkien",
+        "text": "J. R. R. Tolkien wrote The Hobbit and was a professor at Oxford University."
+      },
+      {
+        "title": "Oxford University",
+        "text": "Oxford University is a collegiate research university in Oxford, England."
+      }
+    ]
+  },
+  {
+    "qid": "hp2",
+    "difficulty": "medium",
+    "question": "What river flows through the city where Ada Lovelace was born?",
+    "gold_answer": "River Thames",
+    "context": [
+      {
+        "title": "Ada Lovelace",
+        "text": "Ada Lovelace was born in London, England."
+      },
+      {
+        "title": "London",
+        "text": "London is crossed by the River Thames."
+      }
+    ]
+  },
+  {
+    "qid": "hp3",
+    "difficulty": "easy",
+    "question": "What instrument did the composer of The Four Seasons mainly play?",
+    "gold_answer": "violin",
+    "context": [
+      {
+        "title": "The Four Seasons",
+        "text": "The Four Seasons is a group of violin concertos by Antonio Vivaldi."
+      },
+      {
+        "title": "Antonio Vivaldi",
+        "text": "Antonio Vivaldi was an Italian Baroque composer and virtuoso violinist."
+      }
+    ]
+  },
+  {
+    "qid": "hp4",
+    "difficulty": "medium",
+    "question": "Which ocean borders the country whose capital is Lima?",
+    "gold_answer": "Pacific Ocean",
+    "context": [
+      {
+        "title": "Lima",
+        "text": "Lima is the capital city of Peru."
+      },
+      {
+        "title": "Peru",
+        "text": "Peru borders the Pacific Ocean."
+      }
+    ]
+  },
+  {
+    "qid": "hp5",
+    "difficulty": "easy",
+    "question": "What field did the scientist who proposed the three laws of motion study in addition to physics?",
+    "gold_answer": "mathematics",
+    "context": [
+      {
+        "title": "Isaac Newton",
+        "text": "Isaac Newton formulated the laws of motion and was a physicist and mathematician."
+      },
+      {
+        "title": "Laws of motion",
+        "text": "The three laws of motion are attributed to Isaac Newton."
+      }
+    ]
+  },
+  {
+    "qid": "hp6",
+    "difficulty": "hard",
+    "question": "What sea borders the country where Petra is located?",
+    "gold_answer": "Dead Sea",
+    "context": [
+      {
+        "title": "Petra",
+        "text": "Petra is a historical city in Jordan."
+      },
+      {
+        "title": "Jordan",
+        "text": "Jordan borders the Dead Sea to the west."
+      }
+    ]
+  },
+  {
+    "qid": "hp7",
+    "difficulty": "medium",
+    "question": "Which language family does the primary language of Brazil belong to?",
+    "gold_answer": "Romance",
+    "context": [
+      {
+        "title": "Brazil",
+        "text": "The official language of Brazil is Portuguese."
+      },
+      {
+        "title": "Portuguese language",
+        "text": "Portuguese is a Romance language."
+      }
+    ]
+  },
+  {
+    "qid": "hp8",
+    "difficulty": "hard",
+    "question": "Which mountain range contains the highest mountain in the country whose capital is Kathmandu?",
+    "gold_answer": "Himalayas",
+    "context": [
+      {
+        "title": "Kathmandu",
+        "text": "Kathmandu is the capital city of Nepal."
+      },
+      {
+        "title": "Nepal",
+        "text": "Mount Everest, the highest mountain in Nepal, is part of the Himalayas."
+      }
+    ]
+  },
+  {
+    "qid": "hp9",
+    "difficulty": "easy",
+    "question": "Which country is the birthplace of the scientist who developed the theory of relativity?",
+    "gold_answer": "Germany",
+    "context": [
+      {
+        "title": "Albert Einstein",
+        "text": "Albert Einstein developed the theory of relativity and was born in Germany."
+      },
+      {
+        "title": "Germany",
+        "text": "Germany is a country in Central Europe."
+      }
+    ]
+  },
+  {
+    "qid": "hp10",
+    "difficulty": "medium",
+    "question": "What continent is the country located in where the Amazon River flows?",
+    "gold_answer": "South America",
+    "context": [
+      {
+        "title": "Amazon River",
+        "text": "The Amazon River flows through Brazil."
+      },
+      {
+        "title": "Brazil",
+        "text": "Brazil is located in South America."
+      }
+    ]
+  },
+  {
+    "qid": "hp11",
+    "difficulty": "easy",
+    "question": "What instrument is played by the musician who composed Fur Elise?",
+    "gold_answer": "piano",
+    "context": [
+      {
+        "title": "Fur Elise",
+        "text": "Fur Elise is a famous piano piece composed by Ludwig van Beethoven."
+      },
+      {
+        "title": "Ludwig van Beethoven",
+        "text": "Beethoven was a German composer and pianist."
+      }
+    ]
+  },
+  {
+    "qid": "hp12",
+    "difficulty": "medium",
+    "question": "Which city is the capital of the country where the Eiffel Tower is located?",
+    "gold_answer": "Paris",
+    "context": [
+      {
+        "title": "Eiffel Tower",
+        "text": "The Eiffel Tower is located in France."
+      },
+      {
+        "title": "France",
+        "text": "The capital city of France is Paris."
+      }
+    ]
+  },
+  {
+    "qid": "hp13",
+    "difficulty": "easy",
+    "question": "What sport is played by the athlete who won multiple NBA championships with the Chicago Bulls?",
+    "gold_answer": "basketball",
+    "context": [
+      {
+        "title": "Michael Jordan",
+        "text": "Michael Jordan won multiple NBA championships with the Chicago Bulls."
+      },
+      {
+        "title": "NBA",
+        "text": "The NBA is a professional basketball league."
+      }
+    ]
+  },
+  {
+    "qid": "hp14",
+    "difficulty": "medium",
+    "question": "Which ocean lies to the east of the country where Tokyo is located?",
+    "gold_answer": "Pacific Ocean",
+    "context": [
+      {
+        "title": "Tokyo",
+        "text": "Tokyo is the capital city of Japan."
+      },
+      {
+        "title": "Japan",
+        "text": "Japan is an island nation in East Asia bordered by the Pacific Ocean."
+      }
+    ]
+  },
+  {
+    "qid": "hp15",
+    "difficulty": "hard",
+    "question": "Which empire ruled the region where the Colosseum is located?",
+    "gold_answer": "Roman Empire",
+    "context": [
+      {
+        "title": "Colosseum",
+        "text": "The Colosseum is an ancient amphitheater in Rome."
+      },
+      {
+        "title": "Rome",
+        "text": "Rome was the center of the Roman Empire."
+      }
+    ]
+  },
+  {
+    "qid": "hp16",
+    "difficulty": "easy",
+    "question": "What color is typically associated with the planet named after the Roman god of war?",
+    "gold_answer": "red",
+    "context": [
+      {
+        "title": "Mars",
+        "text": "Mars is named after the Roman god of war."
+      },
+      {
+        "title": "Mars appearance",
+        "text": "Mars is often called the Red Planet due to its reddish appearance."
+      }
+    ]
+  },
+  {
+    "qid": "hp17",
+    "difficulty": "medium",
+    "question": "Which language is spoken in the country where the Taj Mahal is located?",
+    "gold_answer": "Hindi",
+    "context": [
+      {
+        "title": "Taj Mahal",
+        "text": "The Taj Mahal is located in India."
+      },
+      {
+        "title": "India",
+        "text": "Hindi is one of the primary languages spoken in India."
+      }
+    ]
+  },
+  {
+    "qid": "hp18",
+    "difficulty": "easy",
+    "question": "What animal is known as man's best friend and is often kept as a pet?",
+    "gold_answer": "dog",
+    "context": [
+      {
+        "title": "Dog",
+        "text": "Dogs are commonly referred to as man's best friend."
+      },
+      {
+        "title": "Pets",
+        "text": "Dogs are one of the most popular pets worldwide."
+      }
+    ]
+  },
+  {
+    "qid": "hp19",
+    "difficulty": "medium",
+    "question": "Which planet is known for its rings and is the sixth planet from the Sun?",
+    "gold_answer": "Saturn",
+    "context": [
+      {
+        "title": "Saturn",
+        "text": "Saturn is the sixth planet from the Sun."
+      },
+      {
+        "title": "Saturn rings",
+        "text": "Saturn is famous for its prominent ring system."
+      }
+    ]
+  },
+  {
+    "qid": "hp20",
+    "difficulty": "hard",
+    "question": "Which scientist discovered gravity and also developed calculus?",
+    "gold_answer": "Isaac Newton",
+    "context": [
+      {
+        "title": "Gravity",
+        "text": "The law of gravity was formulated by Isaac Newton."
+      },
+      {
+        "title": "Isaac Newton",
+        "text": "Newton was a mathematician who contributed to the development of calculus."
+      }
+    ]
+  },
+  {
+    "qid": "hp21",
+    "difficulty": "easy",
+    "question": "Which gas do plants absorb during photosynthesis?",
+    "gold_answer": "carbon dioxide",
+    "context": [
+      {
+        "title": "Photosynthesis",
+        "text": "Photosynthesis is the process by which plants convert light energy into chemical energy."
+      },
+      {
+        "title": "Photosynthesis inputs",
+        "text": "Plants absorb carbon dioxide during photosynthesis."
+      }
+    ]
+  },
+  {
+    "qid": "hp22",
+    "difficulty": "medium",
+    "question": "Which continent is Egypt located in?",
+    "gold_answer": "Africa",
+    "context": [
+      {
+        "title": "Egypt",
+        "text": "Egypt is a country located in northeastern Africa."
+      },
+      {
+        "title": "Africa",
+        "text": "Africa is the second largest continent."
+      }
+    ]
+  },
+  {
+    "qid": "hp23",
+    "difficulty": "hard",
+    "question": "Which war involved the United States and ended in 1945 after the use of atomic bombs?",
+    "gold_answer": "World War II",
+    "context": [
+      {
+        "title": "Atomic bomb",
+        "text": "Atomic bombs were used by the United States in 1945."
+      },
+      {
+        "title": "World War II",
+        "text": "World War II ended in 1945 after the use of atomic bombs."
+      }
+    ]
+  },
+  {
+    "qid": "hp24",
+    "difficulty": "easy",
+    "question": "What is the largest mammal in the world?",
+    "gold_answer": "blue whale",
+    "context": [
+      {
+        "title": "Blue whale",
+        "text": "The blue whale is the largest mammal in the world."
+      },
+      {
+        "title": "Mammals",
+        "text": "Mammals are warm-blooded vertebrates."
+      }
+    ]
+  },
+  {
+    "qid": "hp25",
+    "difficulty": "medium",
+    "question": "Which currency is used in the country where Berlin is located?",
+    "gold_answer": "Euro",
+    "context": [
+      {
+        "title": "Berlin",
+        "text": "Berlin is the capital of Germany."
+      },
+      {
+        "title": "Germany",
+        "text": "Germany uses the Euro as its currency."
+      }
+    ]
+  },
+  {
+    "qid": "hp26",
+    "difficulty": "hard",
+    "question": "Which scientist proposed heliocentrism and influenced Galileo?",
+    "gold_answer": "Nicolaus Copernicus",
+    "context": [
+      {
+        "title": "Heliocentrism",
+        "text": "Heliocentrism was proposed by Nicolaus Copernicus."
+      },
+      {
+        "title": "Galileo Galilei",
+        "text": "Galileo supported the heliocentric model introduced by Copernicus."
+      }
+    ]
+  },
+  {
+    "qid": "hp27",
+    "difficulty": "easy",
+    "question": "What is the boiling point of water at sea level in Celsius?",
+    "gold_answer": "100",
+    "context": [
+      {
+        "title": "Water",
+        "text": "Water boils at 100 degrees Celsius at sea level."
+      },
+      {
+        "title": "Celsius scale",
+        "text": "The Celsius scale is used to measure temperature."
+      }
+    ]
+  },
+  {
+    "qid": "hp28",
+    "difficulty": "medium",
+    "question": "Which sport uses a racket and is played at Wimbledon?",
+    "gold_answer": "tennis",
+    "context": [
+      {
+        "title": "Wimbledon",
+        "text": "Wimbledon is a famous tennis tournament."
+      },
+      {
+        "title": "Tennis",
+        "text": "Tennis is played using a racket."
+      }
+    ]
+  },
+  {
+    "qid": "hp29",
+    "difficulty": "hard",
+    "question": "Which country is the birthplace of the author whose novel features the character Atticus Finch?",
+    "gold_answer": "United States",
+    "context": [
+      {
+        "title": "To Kill a Mockingbird",
+        "text": "Atticus Finch is a central character in the novel To Kill a Mockingbird written by Harper Lee."
+      },
+      {
+        "title": "Harper Lee",
+        "text": "Harper Lee was an American novelist born in the United States."
+      }
+    ]
+  },
+  {
+    "qid": "hp30",
+    "difficulty": "hard",
+    "question": "What is the capital of the country where the inventor of the telephone was born?",
+    "gold_answer": "London",
+    "context": [
+      {
+        "title": "Alexander Graham Bell",
+        "text": "Alexander Graham Bell, the inventor of the telephone, was born in Scotland."
+      },
+      {
+        "title": "Scotland",
+        "text": "Scotland is part of the United Kingdom, whose capital is London."
+      }
+    ]
+  },
+  {
+    "qid": "hp31",
+    "difficulty": "hard",
+    "question": "Which mountain range is located in the country where the Ganges River originates?",
+    "gold_answer": "Himalayas",
+    "context": [
+      {
+        "title": "Ganges River",
+        "text": "The Ganges River originates in India."
+      },
+      {
+        "title": "India geography",
+        "text": "The Himalayas are located in northern India."
+      }
+    ]
+  },
+  {
+    "qid": "hp32",
+    "difficulty": "medium",
+    "question": "Which language is spoken in the country where the city of Barcelona is located?",
+    "gold_answer": "Spanish",
+    "context": [
+      {
+        "title": "Barcelona",
+        "text": "Barcelona is a major city in Spain."
+      },
+      {
+        "title": "Spain",
+        "text": "The official language of Spain is Spanish."
+      }
+    ]
+  },
+  {
+    "qid": "hp33",
+    "difficulty": "hard",
+    "question": "Which scientist developed the laws of motion and also served as a member of the parliament of his country?",
+    "gold_answer": "Isaac Newton",
+    "context": [
+      {
+        "title": "Laws of motion",
+        "text": "The laws of motion were formulated by Isaac Newton."
+      },
+      {
+        "title": "Isaac Newton",
+        "text": "Newton was an English scientist who also served as a Member of Parliament."
+      }
+    ]
+  },
+  {
+    "qid": "hp34",
+    "difficulty": "hard",
+    "question": "What ocean borders the country where the city of Sydney is located?",
+    "gold_answer": "Pacific Ocean",
+    "context": [
+      {
+        "title": "Sydney",
+        "text": "Sydney is a major city in Australia."
+      },
+      {
+        "title": "Australia",
+        "text": "Australia is bordered by the Pacific Ocean."
+      }
+    ]
+  },
+  {
+    "qid": "hp35",
+    "difficulty": "medium",
+    "question": "Which instrument is associated with the composer of Swan Lake?",
+    "gold_answer": "piano",
+    "context": [
+      {
+        "title": "Swan Lake",
+        "text": "Swan Lake is a ballet composed by Pyotr Ilyich Tchaikovsky."
+      },
+      {
+        "title": "Tchaikovsky",
+        "text": "Tchaikovsky was a Russian composer known for playing the piano."
+      }
+    ]
+  },
+  {
+    "qid": "hp36",
+    "difficulty": "hard",
+    "question": "Which empire ruled the region where the philosopher Socrates lived?",
+    "gold_answer": "Athenian Empire",
+    "context": [
+      {
+        "title": "Socrates",
+        "text": "Socrates was a classical Greek philosopher who lived in Athens."
+      },
+      {
+        "title": "Athens",
+        "text": "Athens was a powerful city-state that led the Athenian Empire."
+      }
+    ]
+  },
+  {
+    "qid": "hp37",
+    "difficulty": "hard",
+    "question": "What is the currency used in the country where Mount Fuji is located?",
+    "gold_answer": "Yen",
+    "context": [
+      {
+        "title": "Mount Fuji",
+        "text": "Mount Fuji is the highest mountain in Japan."
+      },
+      {
+        "title": "Japan",
+        "text": "The currency used in Japan is the Yen."
+      }
+    ]
+  },
+  {
+    "qid": "hp38",
+    "difficulty": "hard",
+    "question": "Which scientist proposed evolution by natural selection and was born in the same country where London is located?",
+    "gold_answer": "Charles Darwin",
+    "context": [
+      {
+        "title": "Natural selection",
+        "text": "The theory of evolution by natural selection was proposed by Charles Darwin."
+      },
+      {
+        "title": "London",
+        "text": "London is located in England."
+      },
+      {
+        "title": "Charles Darwin",
+        "text": "Charles Darwin was an English naturalist."
+      }
+    ]
+  },
+  {
+    "qid": "hp39",
+    "difficulty": "hard",
+    "question": "Which sea borders the country where the ancient city of Troy was located?",
+    "gold_answer": "Aegean Sea",
+    "context": [
+      {
+        "title": "Troy",
+        "text": "The ancient city of Troy was located in what is now Turkey."
+      },
+      {
+        "title": "Turkey",
+        "text": "Turkey borders the Aegean Sea."
+      }
+    ]
+  },
+  {
+    "qid": "hp40",
+    "difficulty": "medium",
+    "question": "Which continent contains the country where the Nile River flows?",
+    "gold_answer": "Africa",
+    "context": [
+      {
+        "title": "Nile River",
+        "text": "The Nile River flows through Egypt."
+      },
+      {
+        "title": "Egypt",
+        "text": "Egypt is located in Africa."
+      }
+    ]
+  },
+  {
+    "qid": "hp41",
+    "difficulty": "hard",
+    "question": "Which language family does the language spoken in the birthplace of Pablo Picasso belong to?",
+    "gold_answer": "Romance",
+    "context": [
+      {
+        "title": "Pablo Picasso",
+        "text": "Pablo Picasso was born in Spain."
+      },
+      {
+        "title": "Spanish language",
+        "text": "Spanish is a Romance language."
+      }
+    ]
+  },
+  {
+    "qid": "hp42",
+    "difficulty": "hard",
+    "question": "Which war involved the country where Napoleon Bonaparte was born?",
+    "gold_answer": "French Revolutionary Wars",
+    "context": [
+      {
+        "title": "Napoleon Bonaparte",
+        "text": "Napoleon Bonaparte was born in France."
+      },
+      {
+        "title": "France history",
+        "text": "France was heavily involved in the French Revolutionary Wars."
+      }
+    ]
+  },
+  {
+    "qid": "hp43",
+    "difficulty": "medium",
+    "question": "Which city is the capital of the country where the pyramids of Giza are located?",
+    "gold_answer": "Cairo",
+    "context": [
+      {
+        "title": "Pyramids of Giza",
+        "text": "The pyramids of Giza are located in Egypt."
+      },
+      {
+        "title": "Egypt",
+        "text": "The capital of Egypt is Cairo."
+      }
+    ]
+  },
+  {
+    "qid": "hp44",
+    "difficulty": "hard",
+    "question": "Which scientist studied electromagnetism and shares a unit of measurement named after him?",
+    "gold_answer": "Michael Faraday",
+    "context": [
+      {
+        "title": "Electromagnetism",
+        "text": "Michael Faraday made major contributions to electromagnetism."
+      },
+      {
+        "title": "Farad",
+        "text": "The farad is a unit of electrical capacitance named after Michael Faraday."
+      }
+    ]
+  },
+  {
+    "qid": "hp45",
+    "difficulty": "hard",
+    "question": "Which ocean borders the country where the Andes mountain range is located?",
+    "gold_answer": "Pacific Ocean",
+    "context": [
+      {
+        "title": "Andes",
+        "text": "The Andes mountain range runs through countries like Chile and Peru."
+      },
+      {
+        "title": "Chile",
+        "text": "Chile borders the Pacific Ocean."
+      }
+    ]
+  },
+  {
+    "qid": "hp46",
+    "difficulty": "medium",
+    "question": "Which sport is associated with the event known as the Super Bowl?",
+    "gold_answer": "American football",
+    "context": [
+      {
+        "title": "Super Bowl",
+        "text": "The Super Bowl is the championship game of the NFL."
+      },
+      {
+        "title": "NFL",
+        "text": "The NFL is a professional American football league."
+      }
+    ]
+  },
+  {
+    "qid": "hp47",
+    "difficulty": "hard",
+    "question": "Which philosopher taught the student who later became the tutor of Alexander the Great?",
+    "gold_answer": "Socrates",
+    "context": [
+      {
+        "title": "Plato",
+        "text": "Plato was a student of Socrates."
+      },
+      {
+        "title": "Aristotle",
+        "text": "Aristotle was a student of Plato and later became the tutor of Alexander the Great."
+      }
+    ]
+  },
+  {
+    "qid": "hp48",
+    "difficulty": "hard",
+    "question": "Which country is home to the city where the headquarters of the United Nations is located?",
+    "gold_answer": "United States",
+    "context": [
+      {
+        "title": "United Nations Headquarters",
+        "text": "The headquarters of the United Nations is located in New York City."
+      },
+      {
+        "title": "New York City",
+        "text": "New York City is in the United States."
+      }
+    ]
+  },
+  {
+    "qid": "hp49",
+    "difficulty": "hard",
+    "question": "Which country is the birthplace of the scientist whose laws were used by the engineer that improved the steam engine?",
+    "gold_answer": "England",
+    "context": [
+      {
+        "title": "Steam engine",
+        "text": "James Watt improved the steam engine using principles influenced by earlier scientists."
+      },
+      {
+        "title": "Isaac Newton",
+        "text": "Isaac Newton formulated the laws of motion and was born in England."
+      },
+      {
+        "title": "James Watt",
+        "text": "James Watt was an engineer who improved the steam engine."
+      }
+    ]
+  },
+  {
+    "qid": "hp50",
+    "difficulty": "hard",
+    "question": "What language family does the language spoken in the country of the inventor of the light bulb belong to?",
+    "gold_answer": "Germanic",
+    "context": [
+      {
+        "title": "Light bulb",
+        "text": "Thomas Edison is credited with inventing the practical light bulb."
+      },
+      {
+        "title": "Thomas Edison",
+        "text": "Thomas Edison was an American inventor."
+      },
+      {
+        "title": "English language",
+        "text": "English is a Germanic language."
+      }
+    ]
+  },
+  {
+    "qid": "hp51",
+    "difficulty": "hard",
+    "question": "Which ocean borders the country where the philosopher who taught Aristotle was born?",
+    "gold_answer": "Aegean Sea",
+    "context": [
+      {
+        "title": "Socrates",
+        "text": "Socrates was a Greek philosopher."
+      },
+      {
+        "title": "Plato",
+        "text": "Plato was a student of Socrates and teacher of Aristotle."
+      },
+      {
+        "title": "Greece",
+        "text": "Greece borders the Aegean Sea."
+      }
+    ]
+  },
+  {
+    "qid": "hp52",
+    "difficulty": "hard",
+    "question": "Which continent contains the country where the author of '1984' was born?",
+    "gold_answer": "Europe",
+    "context": [
+      {
+        "title": "1984",
+        "text": "1984 is a novel written by George Orwell."
+      },
+      {
+        "title": "George Orwell",
+        "text": "George Orwell was born in India but was a British writer."
+      },
+      {
+        "title": "United Kingdom",
+        "text": "The United Kingdom is in Europe."
+      }
+    ]
+  },
+  {
+    "qid": "hp53",
+    "difficulty": "hard",
+    "question": "Which empire ruled the region where the scientist who developed heliocentrism was born?",
+    "gold_answer": "Holy Roman Empire",
+    "context": [
+      {
+        "title": "Nicolaus Copernicus",
+        "text": "Copernicus was born in the Kingdom of Poland."
+      },
+      {
+        "title": "Poland history",
+        "text": "Poland was part of regions influenced by the Holy Roman Empire."
+      },
+      {
+        "title": "Heliocentrism",
+        "text": "The heliocentric model was proposed by Copernicus."
+      }
+    ]
+  },
+  {
+    "qid": "hp54",
+    "difficulty": "hard",
+    "question": "Which sea borders the country where the mathematician who introduced the concept of algorithms was born?",
+    "gold_answer": "Caspian Sea",
+    "context": [
+      {
+        "title": "Al-Khwarizmi",
+        "text": "Al-Khwarizmi was a Persian mathematician."
+      },
+      {
+        "title": "Persia",
+        "text": "Ancient Persia corresponds to modern-day Iran."
+      },
+      {
+        "title": "Iran",
+        "text": "Iran borders the Caspian Sea."
+      }
+    ]
+  },
+  {
+    "qid": "hp55",
+    "difficulty": "hard",
+    "question": "Which mountain range lies in the country where the philosopher who wrote 'The Republic' was born?",
+    "gold_answer": "Pindus Mountains",
+    "context": [
+      {
+        "title": "The Republic",
+        "text": "The Republic was written by Plato."
+      },
+      {
+        "title": "Plato",
+        "text": "Plato was born in ancient Greece."
+      },
+      {
+        "title": "Greece geography",
+        "text": "The Pindus mountain range runs through Greece."
+      }
+    ]
+  },
+  {
+    "qid": "hp56",
+    "difficulty": "hard",
+    "question": "Which currency is used in the country where the scientist who discovered penicillin was born?",
+    "gold_answer": "Pound sterling",
+    "context": [
+      {
+        "title": "Penicillin",
+        "text": "Penicillin was discovered by Alexander Fleming."
+      },
+      {
+        "title": "Alexander Fleming",
+        "text": "Fleming was born in Scotland."
+      },
+      {
+        "title": "United Kingdom",
+        "text": "The currency of the United Kingdom is the pound sterling."
+      }
+    ]
+  },
+  {
+    "qid": "hp57",
+    "difficulty": "hard",
+    "question": "Which river flows through the country where the composer of The Magic Flute was born?",
+    "gold_answer": "Danube",
+    "context": [
+      {
+        "title": "The Magic Flute",
+        "text": "The Magic Flute was composed by Wolfgang Amadeus Mozart."
+      },
+      {
+        "title": "Mozart",
+        "text": "Mozart was born in Austria."
+      },
+      {
+        "title": "Austria",
+        "text": "The Danube River flows through Austria."
+      }
+    ]
+  },
+  {
+    "qid": "hp58",
+    "difficulty": "hard",
+    "question": "Which war involved the country where the scientist who discovered radioactivity was born?",
+    "gold_answer": "World War I",
+    "context": [
+      {
+        "title": "Marie Curie",
+        "text": "Marie Curie was born in Poland."
+      },
+      {
+        "title": "Poland history",
+        "text": "Poland was heavily affected during World War I."
+      },
+      {
+        "title": "Radioactivity",
+        "text": "Marie Curie conducted pioneering research on radioactivity."
+      }
+    ]
+  },
+  {
+    "qid": "hp59",
+    "difficulty": "hard",
+    "question": "Which language family does the language spoken in the country of the painter of the Mona Lisa belong to?",
+    "gold_answer": "Romance",
+    "context": [
+      {
+        "title": "Mona Lisa",
+        "text": "The Mona Lisa was painted by Leonardo da Vinci."
+      },
+      {
+        "title": "Leonardo da Vinci",
+        "text": "Leonardo da Vinci was an Italian artist."
+      },
+      {
+        "title": "Italian language",
+        "text": "Italian is a Romance language."
+      }
+    ]
+  },
+  {
+    "qid": "hp60",
+    "difficulty": "hard",
+    "question": "Which ocean borders the country where the first man to walk on the Moon was born?",
+    "gold_answer": "Atlantic Ocean",
+    "context": [
+      {
+        "title": "Neil Armstrong",
+        "text": "Neil Armstrong was the first man to walk on the Moon and was American."
+      },
+      {
+        "title": "United States",
+        "text": "The United States borders the Atlantic Ocean."
+      },
+      {
+        "title": "Apollo 11",
+        "text": "Apollo 11 was the mission that landed Armstrong on the Moon."
+      }
+    ]
+  },
+  {
+    "qid": "hp61",
+    "difficulty": "hard",
+    "question": "Which continent contains the country where the philosopher who tutored Alexander the Great was born?",
+    "gold_answer": "Europe",
+    "context": [
+      {
+        "title": "Aristotle",
+        "text": "Aristotle tutored Alexander the Great and was Greek."
+      },
+      {
+        "title": "Greece",
+        "text": "Greece is located in Europe."
+      },
+      {
+        "title": "Alexander the Great",
+        "text": "Alexander the Great was a king of Macedon."
+      }
+    ]
+  },
+  {
+    "qid": "hp62",
+    "difficulty": "hard",
+    "question": "Which sea borders the country where the author of Don Quixote was born?",
+    "gold_answer": "Mediterranean Sea",
+    "context": [
+      {
+        "title": "Don Quixote",
+        "text": "Don Quixote was written by Miguel de Cervantes."
+      },
+      {
+        "title": "Miguel de Cervantes",
+        "text": "Cervantes was born in Spain."
+      },
+      {
+        "title": "Spain geography",
+        "text": "Spain borders the Mediterranean Sea."
+      }
+    ]
+  },
+  {
+    "qid": "hp63",
+    "difficulty": "hard",
+    "question": "Which empire ruled the region where the birthplace of Julius Caesar is located?",
+    "gold_answer": "Roman Empire",
+    "context": [
+      {
+        "title": "Julius Caesar",
+        "text": "Julius Caesar was born in Rome."
+      },
+      {
+        "title": "Rome",
+        "text": "Rome was the center of the Roman Empire."
+      },
+      {
+        "title": "Roman Empire",
+        "text": "The Roman Empire ruled vast territories around the Mediterranean."
+      }
+    ]
+  },
+  {
+    "qid": "hp64",
+    "difficulty": "hard",
+    "question": "Which river flows through the country where the scientist who discovered X-rays was born?",
+    "gold_answer": "Rhine",
+    "context": [
+      {
+        "title": "X-rays",
+        "text": "X-rays were discovered by Wilhelm Conrad Röntgen."
+      },
+      {
+        "title": "Röntgen",
+        "text": "Röntgen was born in Germany."
+      },
+      {
+        "title": "Germany geography",
+        "text": "The Rhine River flows through Germany."
+      }
+    ]
+  },
+  {
+    "qid": "hp65",
+    "difficulty": "hard",
+    "question": "Which currency is used in the country where the Beatles were formed?",
+    "gold_answer": "Pound sterling",
+    "context": [
+      {
+        "title": "The Beatles",
+        "text": "The Beatles were formed in Liverpool."
+      },
+      {
+        "title": "Liverpool",
+        "text": "Liverpool is a city in the United Kingdom."
+      },
+      {
+        "title": "United Kingdom",
+        "text": "The currency of the United Kingdom is the pound sterling."
+      }
+    ]
+  },
+  {
+    "qid": "hp66",
+    "difficulty": "hard",
+    "question": "Which mountain range lies in the country where the headquarters of NATO is located?",
+    "gold_answer": "Ardennes",
+    "context": [
+      {
+        "title": "NATO",
+        "text": "The headquarters of NATO is located in Brussels."
+      },
+      {
+        "title": "Brussels",
+        "text": "Brussels is the capital of Belgium."
+      },
+      {
+        "title": "Belgium geography",
+        "text": "The Ardennes is a mountain region in Belgium."
+      }
+    ]
+  },
+  {
+    "qid": "hp67",
+    "difficulty": "hard",
+    "question": "Which language family does the language spoken in the country of the ancient city of Machu Picchu belong to?",
+    "gold_answer": "Romance",
+    "context": [
+      {
+        "title": "Machu Picchu",
+        "text": "Machu Picchu is located in Peru."
+      },
+      {
+        "title": "Peru",
+        "text": "The official language of Peru is Spanish."
+      },
+      {
+        "title": "Spanish language",
+        "text": "Spanish is a Romance language."
+      }
+    ]
+  },
+  {
+    "qid": "hp68",
+    "difficulty": "hard",
+    "question": "Which ocean borders the country where the city hosting the Olympic Games in 2008 is located?",
+    "gold_answer": "Pacific Ocean",
+    "context": [
+      {
+        "title": "2008 Olympics",
+        "text": "The 2008 Olympic Games were held in Beijing."
+      },
+      {
+        "title": "Beijing",
+        "text": "Beijing is the capital of China."
+      },
+      {
+        "title": "China geography",
+        "text": "China borders the Pacific Ocean."
+      }
+    ]
+  },
+  {
+    "qid": "hp69",
+    "difficulty": "hard",
+    "question": "Which country is the birthplace of the scientist whose equations were later used by the physicist who developed quantum mechanics?",
+    "gold_answer": "England",
+    "context": [
+      {
+        "title": "Quantum mechanics",
+        "text": "Erwin Schrödinger developed key equations in quantum mechanics building on earlier physics."
+      },
+      {
+        "title": "Isaac Newton",
+        "text": "Isaac Newton developed classical mechanics and was born in England."
+      },
+      {
+        "title": "Schrödinger",
+        "text": "Schrödinger's work built upon earlier classical mechanics principles."
+      }
+    ]
+  },
+  {
+    "qid": "hp70",
+    "difficulty": "hard",
+    "question": "Which sea borders the country where the teacher of the student of Socrates was born?",
+    "gold_answer": "Aegean Sea",
+    "context": [
+      {
+        "title": "Socrates",
+        "text": "Socrates taught Plato."
+      },
+      {
+        "title": "Plato",
+        "text": "Plato taught Aristotle."
+      },
+      {
+        "title": "Aristotle",
+        "text": "Aristotle was born in Greece."
+      },
+      {
+        "title": "Greece",
+        "text": "Greece borders the Aegean Sea."
+      }
+    ]
+  },
+  {
+    "qid": "hp71",
+    "difficulty": "hard",
+    "question": "Which language family does the language spoken in the country where the inventor of Facebook was born belong to?",
+    "gold_answer": "Germanic",
+    "context": [
+      {
+        "title": "Facebook",
+        "text": "Facebook was founded by Mark Zuckerberg."
+      },
+      {
+        "title": "Mark Zuckerberg",
+        "text": "Mark Zuckerberg was born in the United States."
+      },
+      {
+        "title": "United States",
+        "text": "The primary language spoken is English."
+      },
+      {
+        "title": "English language",
+        "text": "English belongs to the Germanic language family."
+      }
+    ]
+  },
+  {
+    "qid": "hp72",
+    "difficulty": "hard",
+    "question": "Which ocean borders the country where the capital city of the country of the Eiffel Tower is located?",
+    "gold_answer": "Atlantic Ocean",
+    "context": [
+      {
+        "title": "Eiffel Tower",
+        "text": "The Eiffel Tower is located in France."
+      },
+      {
+        "title": "France",
+        "text": "The capital of France is Paris."
+      },
+      {
+        "title": "Paris",
+        "text": "Paris is in France."
+      },
+      {
+        "title": "France geography",
+        "text": "France borders the Atlantic Ocean."
+      }
+    ]
+  },
+  {
+    "qid": "hp73",
+    "difficulty": "hard",
+    "question": "Which river flows through the country where the composer of the opera Carmen was born?",
+    "gold_answer": "Seine",
+    "context": [
+      {
+        "title": "Carmen",
+        "text": "The opera Carmen was composed by Georges Bizet."
+      },
+      {
+        "title": "Georges Bizet",
+        "text": "Bizet was born in France."
+      },
+      {
+        "title": "France rivers",
+        "text": "The Seine River flows through France."
+      }
+    ]
+  },
+  {
+    "qid": "hp74",
+    "difficulty": "hard",
+    "question": "Which empire ruled the region where the birthplace of the philosopher who taught Alexander the Great is located?",
+    "gold_answer": "Roman Empire",
+    "context": [
+      {
+        "title": "Aristotle",
+        "text": "Aristotle was born in ancient Greece."
+      },
+      {
+        "title": "Greece history",
+        "text": "Greece later became part of the Roman Empire."
+      },
+      {
+        "title": "Alexander the Great",
+        "text": "Aristotle tutored Alexander the Great."
+      }
+    ]
+  },
+  {
+    "qid": "hp75",
+    "difficulty": "hard",
+    "question": "Which continent contains the country where the author of Hamlet was born?",
+    "gold_answer": "Europe",
+    "context": [
+      {
+        "title": "Hamlet",
+        "text": "Hamlet is a tragedy written by William Shakespeare."
+      },
+      {
+        "title": "William Shakespeare",
+        "text": "Shakespeare was born in England."
+      },
+      {
+        "title": "England",
+        "text": "England is part of Europe."
+      }
+    ]
+  },
+  {
+    "qid": "hp76",
+    "difficulty": "hard",
+    "question": "Which currency is used in the country where the Great Wall is located?",
+    "gold_answer": "Yuan",
+    "context": [
+      {
+        "title": "Great Wall",
+        "text": "The Great Wall is located in China."
+      },
+      {
+        "title": "China",
+        "text": "The currency used in China is the Yuan."
+      }
+    ]
+  },
+  {
+    "qid": "hp77",
+    "difficulty": "hard",
+    "question": "Which mountain range lies in the country where the Amazon rainforest is primarily located?",
+    "gold_answer": "Andes",
+    "context": [
+      {
+        "title": "Amazon rainforest",
+        "text": "The Amazon rainforest is primarily located in Brazil."
+      },
+      {
+        "title": "Brazil geography",
+        "text": "The Andes mountain range runs along the western edge of Brazil."
+      }
+    ]
+  },
+  {
+    "qid": "hp78",
+    "difficulty": "hard",
+    "question": "Which war involved the country where the inventor of the World Wide Web was born?",
+    "gold_answer": "World War II",
+    "context": [
+      {
+        "title": "World Wide Web",
+        "text": "The World Wide Web was invented by Tim Berners-Lee."
+      },
+      {
+        "title": "Tim Berners-Lee",
+        "text": "Tim Berners-Lee was born in the United Kingdom."
+      },
+      {
+        "title": "United Kingdom history",
+        "text": "The United Kingdom was involved in World War II."
+      }
+    ]
+  },
+  {
+    "qid": "hp79",
+    "difficulty": "hard",
+    "question": "Which sea borders the country where the painter of Starry Night was born?",
+    "gold_answer": "North Sea",
+    "context": [
+      {
+        "title": "Starry Night",
+        "text": "The Starry Night was painted by Vincent van Gogh."
+      },
+      {
+        "title": "Van Gogh",
+        "text": "Van Gogh was born in the Netherlands."
+      },
+      {
+        "title": "Netherlands geography",
+        "text": "The Netherlands borders the North Sea."
+      }
+    ]
+  },
+  {
+    "qid": "hp80",
+    "difficulty": "hard",
+    "question": "Which language family does the language spoken in the country of the city of Rome belong to?",
+    "gold_answer": "Romance",
+    "context": [
+      {
+        "title": "Rome",
+        "text": "Rome is the capital of Italy."
+      },
+      {
+        "title": "Italy",
+        "text": "The official language of Italy is Italian."
+      },
+      {
+        "title": "Italian language",
+        "text": "Italian is a Romance language."
+      }
+    ]
+  },
+  {
+    "qid": "hp81",
+    "difficulty": "hard",
+    "question": "Which river flows through the country where the scientist who proposed relativity worked most of his life?",
+    "gold_answer": "Hudson River",
+    "context": [
+      {
+        "title": "Albert Einstein",
+        "text": "Einstein worked in the United States later in his life."
+      },
+      {
+        "title": "United States rivers",
+        "text": "The Hudson River flows through the United States."
+      }
+    ]
+  },
+  {
+    "qid": "hp82",
+    "difficulty": "hard",
+    "question": "Which empire ruled the region where the city of Constantinople was located?",
+    "gold_answer": "Byzantine Empire",
+    "context": [
+      {
+        "title": "Constantinople",
+        "text": "Constantinople was the capital of the Byzantine Empire."
+      },
+      {
+        "title": "Byzantine Empire",
+        "text": "The Byzantine Empire ruled the region for centuries."
+      }
+    ]
+  },
+  {
+    "qid": "hp83",
+    "difficulty": "hard",
+    "question": "Which ocean borders the country where the Nobel Prize originated?",
+    "gold_answer": "Atlantic Ocean",
+    "context": [
+      {
+        "title": "Nobel Prize",
+        "text": "The Nobel Prize was established by Alfred Nobel in Sweden."
+      },
+      {
+        "title": "Sweden geography",
+        "text": "Sweden has a coastline along the Atlantic Ocean."
+      }
+    ]
+  },
+  {
+    "qid": "hp84",
+    "difficulty": "hard",
+    "question": "Which continent contains the country where the philosopher who wrote 'Thus Spoke Zarathustra' was born?",
+    "gold_answer": "Europe",
+    "context": [
+      {
+        "title": "Thus Spoke Zarathustra",
+        "text": "This work was written by Friedrich Nietzsche."
+      },
+      {
+        "title": "Nietzsche",
+        "text": "Nietzsche was born in Germany."
+      },
+      {
+        "title": "Germany",
+        "text": "Germany is in Europe."
+      }
+    ]
+  },
+  {
+    "qid": "hp85",
+    "difficulty": "hard",
+    "question": "Which currency is used in the country where the city of Moscow is located?",
+    "gold_answer": "Ruble",
+    "context": [
+      {
+        "title": "Moscow",
+        "text": "Moscow is the capital of Russia."
+      },
+      {
+        "title": "Russia",
+        "text": "The currency of Russia is the Ruble."
+      }
+    ]
+  },
+  {
+    "qid": "hp86",
+    "difficulty": "hard",
+    "question": "Which mountain range lies in the country where the Nile River has its longest stretch?",
+    "gold_answer": "Ethiopian Highlands",
+    "context": [
+      {
+        "title": "Nile River",
+        "text": "The Nile has significant length through Ethiopia."
+      },
+      {
+        "title": "Ethiopia geography",
+        "text": "The Ethiopian Highlands are a major mountain range in Ethiopia."
+      }
+    ]
+  },
+  {
+    "qid": "hp87",
+    "difficulty": "hard",
+    "question": "Which sea borders the country where the city of Helsinki is located?",
+    "gold_answer": "Baltic Sea",
+    "context": [
+      {
+        "title": "Helsinki",
+        "text": "Helsinki is the capital of Finland."
+      },
+      {
+        "title": "Finland",
+        "text": "Finland borders the Baltic Sea."
+      }
+    ]
+  },
+  {
+    "qid": "hp88",
+    "difficulty": "hard",
+    "question": "Which language family does the language spoken in the country of the city of Athens belong to?",
+    "gold_answer": "Hellenic",
+    "context": [
+      {
+        "title": "Athens",
+        "text": "Athens is the capital of Greece."
+      },
+      {
+        "title": "Greek language",
+        "text": "Greek belongs to the Hellenic language family."
+      }
+    ]
+  },
+  {
+    "qid": "hp89",
+    "difficulty": "hard",
+    "question": "Which country is the birthplace of the scientist whose discoveries influenced the theory developed by Einstein?",
+    "gold_answer": "United Kingdom",
+    "context": [
+      {
+        "title": "Electromagnetism",
+        "text": "James Clerk Maxwell developed equations that influenced later physics including Einstein's work."
+      },
+      {
+        "title": "James Clerk Maxwell",
+        "text": "Maxwell was born in Scotland."
+      },
+      {
+        "title": "Scotland",
+        "text": "Scotland is part of the United Kingdom."
+      }
+    ]
+  },
+  {
+    "qid": "hp90",
+    "difficulty": "hard",
+    "question": "Which sea borders the country where the philosopher who influenced Plato was born?",
+    "gold_answer": "Aegean Sea",
+    "context": [
+      {
+        "title": "Socrates",
+        "text": "Socrates greatly influenced Plato."
+      },
+      {
+        "title": "Socrates origin",
+        "text": "Socrates was born in Greece."
+      },
+      {
+        "title": "Greece geography",
+        "text": "Greece borders the Aegean Sea."
+      }
+    ]
+  },
+  {
+    "qid": "hp91",
+    "difficulty": "hard",
+    "question": "Which language family does the language spoken in the country where Tesla was born belong to?",
+    "gold_answer": "Slavic",
+    "context": [
+      {
+        "title": "Nikola Tesla",
+        "text": "Nikola Tesla was born in modern-day Croatia."
+      },
+      {
+        "title": "Croatia",
+        "text": "The official language of Croatia is Croatian."
+      },
+      {
+        "title": "Croatian language",
+        "text": "Croatian is a South Slavic language."
+      }
+    ]
+  },
+  {
+    "qid": "hp92",
+    "difficulty": "hard",
+    "question": "Which ocean borders the country where the capital of the country of Machu Picchu is located?",
+    "gold_answer": "Pacific Ocean",
+    "context": [
+      {
+        "title": "Machu Picchu",
+        "text": "Machu Picchu is located in Peru."
+      },
+      {
+        "title": "Peru",
+        "text": "The capital of Peru is Lima."
+      },
+      {
+        "title": "Peru geography",
+        "text": "Peru borders the Pacific Ocean."
+      }
+    ]
+  },
+  {
+    "qid": "hp93",
+    "difficulty": "hard",
+    "question": "Which river flows through the country where the scientist who discovered electricity conducted most of his experiments?",
+    "gold_answer": "Thames",
+    "context": [
+      {
+        "title": "Michael Faraday",
+        "text": "Faraday conducted most of his experiments in England."
+      },
+      {
+        "title": "England rivers",
+        "text": "The River Thames flows through England."
+      }
+    ]
+  },
+  {
+    "qid": "hp94",
+    "difficulty": "hard",
+    "question": "Which empire ruled the region where the philosopher who was the teacher of Plato was born?",
+    "gold_answer": "Athenian Empire",
+    "context": [
+      {
+        "title": "Socrates",
+        "text": "Socrates was the teacher of Plato and lived in Athens."
+      },
+      {
+        "title": "Athens history",
+        "text": "Athens was the center of the Athenian Empire."
+      }
+    ]
+  },
+  {
+    "qid": "hp95",
+    "difficulty": "hard",
+    "question": "Which continent contains the country where the artist who painted The Last Supper was born?",
+    "gold_answer": "Europe",
+    "context": [
+      {
+        "title": "The Last Supper",
+        "text": "The Last Supper was painted by Leonardo da Vinci."
+      },
+      {
+        "title": "Leonardo da Vinci",
+        "text": "Leonardo da Vinci was born in Italy."
+      },
+      {
+        "title": "Italy",
+        "text": "Italy is located in Europe."
+      }
+    ]
+  },
+  {
+    "qid": "hp96",
+    "difficulty": "hard",
+    "question": "Which currency is used in the country where the city hosting the 2012 Olympics is located?",
+    "gold_answer": "Pound sterling",
+    "context": [
+      {
+        "title": "2012 Olympics",
+        "text": "The 2012 Olympic Games were held in London."
+      },
+      {
+        "title": "London",
+        "text": "London is in the United Kingdom."
+      },
+      {
+        "title": "United Kingdom",
+        "text": "The currency is the pound sterling."
+      }
+    ]
+  },
+  {
+    "qid": "hp97",
+    "difficulty": "hard",
+    "question": "Which mountain range lies in the country where the scientist who proposed the uncertainty principle was born?",
+    "gold_answer": "Alps",
+    "context": [
+      {
+        "title": "Uncertainty principle",
+        "text": "The uncertainty principle was proposed by Werner Heisenberg."
+      },
+      {
+        "title": "Heisenberg",
+        "text": "Heisenberg was born in Germany."
+      },
+      {
+        "title": "Germany geography",
+        "text": "The Alps extend into southern Germany."
+      }
+    ]
+  },
+  {
+    "qid": "hp98",
+    "difficulty": "hard",
+    "question": "Which war involved the country where the founder of Microsoft was born?",
+    "gold_answer": "World War II",
+    "context": [
+      {
+        "title": "Microsoft",
+        "text": "Microsoft was founded by Bill Gates."
+      },
+      {
+        "title": "Bill Gates",
+        "text": "Bill Gates was born in the United States."
+      },
+      {
+        "title": "United States history",
+        "text": "The United States was involved in World War II."
+      }
+    ]
+  },
+  {
+    "qid": "hp99",
+    "difficulty": "hard",
+    "question": "Which sea borders the country where the city of Istanbul is located?",
+    "gold_answer": "Black Sea",
+    "context": [
+      {
+        "title": "Istanbul",
+        "text": "Istanbul is a major city in Turkey."
+      },
+      {
+        "title": "Turkey geography",
+        "text": "Turkey borders the Black Sea."
+      }
+    ]
+  },
+  {
+    "qid": "hp100",
+    "difficulty": "hard",
+    "question": "Which language family does the language spoken in the country of the city of Cairo belong to?",
+    "gold_answer": "Afro-Asiatic",
+    "context": [
+      {
+        "title": "Cairo",
+        "text": "Cairo is the capital of Egypt."
+      },
+      {
+        "title": "Egypt",
+        "text": "The primary language spoken is Arabic."
+      },
+      {
+        "title": "Arabic language",
+        "text": "Arabic belongs to the Afro-Asiatic language family."
+      }
+    ]
+  }
+]
